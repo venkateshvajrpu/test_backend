@@ -1,0 +1,2 @@
+export const IDENTITY_FACADE = Symbol('IDENTITY_FACADE');
+export const ADMIN_USER_REPOSITORY = Symbol('ADMIN_USER_REPOSITORY');
